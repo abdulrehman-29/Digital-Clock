@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Space Grotesk", sans-serif;
+    background-color: #000;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.light{
+    background-color: #fff;
+    color: #000;
+}
+
+
+main{
+    height: 80vh;
+    width: 90vw;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.date-day{
+    border-top: 1px solid rgba(118, 118, 118, 0.593);
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    letter-spacing: 4px;
+    font-size: 16px;
+}
+
+.control{
+    padding-bottom: 20px;
+    display: flex;
+    position: absolute;
+    top: 15px;
+    justify-content: center;
+    gap: 50px;
+}
+
+.control button{
+    background: none;
+    cursor: pointer;
+    color: inherit;
+    border: 1px solid rgba(108, 108, 108, 0.708);
+    padding: 10px 18px;
+    width: 250px;
+    text-transform: uppercase;
+    font-size: 16px;
+    border-radius: 2px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.control button:hover{
+    background: #fff;
+    color: #000;
+}
+
+.end{
+    border-bottom: 1px solid rgba(118, 118, 118, 0.593);
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    font-size: 16px;
+    letter-spacing: 4px;
+}
+
+.time{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: -5px;
+    font-weight: 700;
+    font-size: 200px;
+    gap: 10px;
+}
+
+.min-wrap{
+    position: relative;
+    display: inline-block;
+}
+
+.sec{
+    position: absolute;
+    color: #cccccc;
+    font-size: 65px;
+    letter-spacing: 0px;
+    font-weight: 400;
+    bottom: 35px;
+    right: -100px;
+}
+
+.colon{
+    color: #b4b4b4;
+}
+
+.ampm{
+    font-size: 44px;
+    top: 36px;
+    right: -97px;
+    color: #b4b4b4;
+    position: absolute;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+@media only screen and (max-width:750px){
+    .time{
+        font-size: 96px;
+    }
+    .ampm{
+        font-size: 35px;
+        top: 0px;
+        right: -70px;
+    }
+    .sec{
+        font-size: 40px;
+        right: -60px;
+        bottom: 7px;
+    }
+}
+
+@media only screen and (max-width:460px){
+    .control button{
+        font-size: 9px;
+        width: 110px;
+        padding: 10px;
+    }
+    .date-day{
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+    .end{
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+    .time{
+        font-size: 60px;
+    }
+    .ampm{
+        font-size: 18px;
+        right: -45px;
+        top: 5px;
+    }
+    .sec{
+        font-size: 19px;
+        right: -38px;
+    }
+}

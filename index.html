@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="control">
+        <button onclick="timeFormat()">12H / 24H</button>
+        <button onclick="changeThemecolor()">Change Theme</button>
+    </div>
+    <main>
+        <div class="top">
+            <div class="date-day">
+                <div id="day"></div>
+                <div id="date"></div>
+            </div>
+        </div>
+        <div class="time">
+            <div id="hour"></div>
+            <span class="colon ">:</span>
+            <div class="min-wrap">
+                <span id="min"></span>
+                <span id="sec" class="sec"></span>
+                <div class="ampm" id="ampm"></div>
+            </div>
+
+
+        </div>
+        <div class="end">
+            <div>ABDUL REHMAN</div>
+            <div>KARACHI, PK</div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
