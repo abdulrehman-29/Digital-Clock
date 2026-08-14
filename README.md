@@ -26,4 +26,4 @@ A sleek, responsive, and minimalist digital clock web application built with van
 
 1. **Clone or Download** the repository:
    ```bash
-   git clone [https://github.com/your-username/digital-clock.git](https://github.com/your-username/digital-clock.git)
+   git clone (https://github.com/abdulrehman-29/Digital-Clock)
