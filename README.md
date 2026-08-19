@@ -18,7 +18,7 @@ A sleek, responsive, and minimalist digital clock web application built with van
 
 * **HTML5** – Structure & Semantic Layout
 * **CSS3** – Minimalist Styling & Responsive Design
-* **JavaScript (ES6+)** – Real-time DOM Updates & Logic
+* **JavaScript (ES6)** – Real-time DOM Updates & Logic
 
 ---
 
