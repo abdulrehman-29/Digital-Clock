@@ -1,4 +1,4 @@
-# Modern Digital Clock
+# Digital Clock
 
 A sleek, responsive, and minimalist digital clock web application built with vanilla web technologies. It provides real-time time keeping with interactive format and theme toggles.
 
